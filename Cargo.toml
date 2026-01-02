@@ -1,0 +1,109 @@
+[workspace]
+members = [
+    "common",
+    "server",
+    "html_adaptor",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["KOZAKI Tsuneaki <kozaki.tsuneaki@gmail.com>"]
+license = "MIT"
+
+[workspace.dependencies]
+argon2 = { version = "0.5.3", features = ["std", "zeroize"] }
+atty = { version = "0.2.14", features = [] }
+bson = { version = "3.1.0", features = [
+    "serde",
+    "serde_json-1",
+    "time-0_3",
+    "uuid-1",
+] }
+clap = { version = "4.5.53", features = ["derive", "env"] }
+color-eyre = { version = "0.6.5", features = [] }
+derive_more = { version = "2.1.1", features = [
+    "constructor",
+    "deref",
+    "deref_mut",
+    "display",
+    "error",
+    "from",
+    "from_str",
+    "try_from",
+    "into",
+    "into_iterator",
+    "is_variant",
+] }
+eyre = { version = "0.6.12", features = [] }
+garde = { version = "0.22.1", features = [
+    "derive",
+    "email",
+    "pattern",
+    "regex",
+    "rust_decimal",
+    "serde",
+    "unicode",
+    "url",
+] }
+mongodb = { version = "3.4.1", features = ["bson-3"] }
+mongodb-ro = { version = "2.3.0", features = [] }
+password-hash = { version = "0.5.0", features = ["std"] }
+rust_decimal = { version = "1.39.0", features = [
+    "db-tokio-postgres",
+    "macros",
+    "serde-with-arbitrary-precision",
+    "serde-with-float",
+    "serde-with-str",
+    "serde_json",
+] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = { version = "1.0.145", features = [
+    "arbitrary_precision",
+    "preserve_order",
+] }
+serde_with = { version = "3.16.1", features = ["json", "time_0_3"] }
+sqlx = { version = "0.8.6", features = [
+    "postgres",
+    "runtime-tokio-rustls",
+    "rust_decimal",
+    "time",
+    "uuid",
+] }
+time = { version = "0.3.44", features = [
+    "formatting",
+    "local-offset",
+    "macros",
+    "parsing",
+    "serde",
+    "serde-human-readable",
+    "serde-well-known",
+] }
+tokio = { version = "1.48.0", features = ["full"] }
+tracing = { version = "0.1.44", features = ["log"] }
+tracing-subscriber = { version = "0.3.22", features = [
+    "env-filter",
+    "json",
+    "serde",
+    "serde_json",
+    "local-time",
+    "matchers",
+    "regex",
+    "time",
+    "tracing",
+    "tracing-log",
+    "tracing-serde",
+] }
+url = { version = "2.5.7", features = ["serde"] }
+uuid = { version = "1.19.0", features = [
+    "fast-rng",
+    "macro-diagnostics",
+    "serde",
+    "v4",
+] }
+zeroize = { version = "1.8.2", features = ["derive", "serde", "std"] }
+futures = { version = "0.3.31", features = ["futures-executor"] }
+futures-util = { version = "0.3.31", features = [] }
+askama = { version = "0.15.1", default-features = false }
+salvo = { version = "0.87.1", default-features = false }

@@ -1,0 +1,87 @@
+[package]
+name = "server"
+version = { workspace = true }
+edition = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+
+[dependencies]
+common = { path = "../common" }
+
+argon2 = { workspace = true }
+atty = { workspace = true }
+bson = { workspace = true }
+clap = { workspace = true }
+color-eyre = { workspace = true }
+derive_more = { workspace = true }
+eyre = { workspace = true }
+garde = { workspace = true }
+mongodb = { workspace = true }
+password-hash = { workspace = true }
+rust_decimal = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_with = { workspace = true }
+sqlx = { workspace = true }
+time = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+url = { workspace = true }
+uuid = { workspace = true }
+zeroize = { workspace = true }
+futures = { workspace = true }
+futures-util = { workspace = true }
+askama = { workspace = true, default-features = true, features = ["serde_json"] }
+salvo = { workspace = true, default-features = true, features = [
+    "affix-state",
+    "basic-auth",
+    "cache",
+    "compression",
+    "cors",
+    "eyre",
+    "flash",
+    "jwt-auth",
+    "oapi",
+    "request-id",
+    "salvo_extra",
+    "serve-static",
+    "session",
+    "trailing-slash",
+    "rustls",
+    "craft",
+    "catch-panic",
+    "logging",
+] }
+
+deadpool-redis = { version = "0.22.0", features = [
+    "json",
+    "serde",
+    "tokio-rustls-comp",
+] }
+redis = { version = "0.32.7", features = [
+    "connection-manager",
+    "json",
+    "rust_decimal",
+    "tokio-rustls-comp",
+    "uuid",
+] }
+
+salvo-flash = { version = "0.87.1", features = [
+    "session-store",
+] }
+salvo-oapi = { version = "0.87.1", features = [
+    "compact_str",
+    "decimal",
+    "eyre",
+    "preserve-order",
+    "preserve-path-order",
+    "preserve-prop-order",
+    "redoc",
+    "scalar",
+    "time",
+    "uuid",
+    "url",
+] }
+salvo-serde-util = { version = "0.87.1", features = [] }
+salvo_extra = { version = "0.87.1", features = [] }

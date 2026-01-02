@@ -1,0 +1,12 @@
+[package]
+name = "html_adaptor"
+edition = { workspace = true }
+version = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+
+[dependencies]
+derive_more = { workspace = true }
+tracing = { workspace = true }
+salvo = { workspace = true }
+askama = { workspace = true }
